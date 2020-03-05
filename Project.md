@@ -16,6 +16,23 @@ We want to build on a working version of the Tic Tac Toe application from the Re
    * On the `Issues` tab, create the following milestones and issues:
       * **Milestone:** Publish
          * **Issue:** Deploy to GitHub Pages (label with `Enhancement`)
+      * **Milestone:** Refactor the code
+         * **Issue:** Rewrite Board to use two loops to make the squares instead of hardcoding them. (Pick a good label for this issue)
+         * **Issue:** Separate each component into its own file, with its own stylesheet (similar to this suggested organization: https://reactjs.org/docs/faq-structure.html)
+      * **Milestone:** Enhanced display
+         * **Issue:** Bold the currently selected item in the move list.    
+         * **Issue:** Display the location for each move in the format (col, row) in the move history list.
+         * **Issue:** When someone wins, highlight the three squares that caused the win.
+         * **Issue:** When no one wins, display a message about the result being a draw.
+      * **Milestone:** Testing 
+         * Note: It is much better to test _as you go_. But the tutorial does not have tests, so we will crate a milestone to add them.
+         * **Issue:** Add tests for the code, inspired by this video: https://www.youtube.com/watch?v=3e1GHCA3GP0
+            * Note: Here is an updated way to install the testing libraries: `npm install @testing-library/react @testing-library/jest-dom react-test-renderer --save-dev`
+         * **Issue:** Add "test-on-commit" (also known as continuous integration), inspired by this article: https://medium.com/better-programming/how-to-setup-continuous-integration-ci-with-react-circleci-and-github-e0efd5040b03
+ 
+      
+
+
 
 ## 3. Deploy the application on GitHub Pages
    * Read about [[deployment|Deploy]] and follow the linked instructions to deploy the Tic Tac Toe application on your repository's GitHub Pages.
