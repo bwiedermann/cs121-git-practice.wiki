@@ -17,9 +17,9 @@ We want to build on a working version of the Tic Tac Toe application from the Re
       * **Milestone:** Publish
          * **Issue:** Deploy to GitHub Pages (label with `Enhancement`)
       * **Milestone:** Refactor the code
-         * **Issue:** Rewrite Board to use two loops to make the squares instead of hardcoding them. (Pick a good label for this issue)
+         * **Issue:** Rewrite Board to use two loops to make the squares instead of hardcoding them. (Pick a good label for this issue, and all the subsequent ones).
          * **Issue:** Separate each component into its own file, with its own stylesheet (similar to this suggested organization: https://reactjs.org/docs/faq-structure.html)
-      * **Milestone:** Enhanced display
+      * **Milestone:** Enhance the display
          * **Issue:** Bold the currently selected item in the move list.    
          * **Issue:** Display the location for each move in the format (col, row) in the move history list.
          * **Issue:** When someone wins, highlight the three squares that caused the win.
@@ -31,11 +31,13 @@ We want to build on a working version of the Tic Tac Toe application from the Re
          * **Issue:** Add "test-on-commit" (also known as continuous integration), inspired by this article: https://medium.com/better-programming/how-to-setup-continuous-integration-ci-with-react-circleci-and-github-e0efd5040b03
  
       
-
-
-
 ## 3. Deploy the application on GitHub Pages
    * Read about [[deployment|Deploy]] and follow the linked instructions to deploy the Tic Tac Toe application on your repository's GitHub Pages.
    * Be sure to use good [[commit messages|commit-messages]]!
    * Remember to complete the card, when you're done :).
+
+## 4. Work on the project
+   * Work your way through the milestones and issues, choosing what looks interesting to you. (Normally, a team would prioritize their issues; but today the priority is based on "That looks interesting!")
+   * Use good [[branching practices|git-flow]] and [[commit-message discipline|Commit-Messages]]!
+   * If you are working on a team today, have each team member work on a different feature, then combine them in a single repository. To do so, make use of the `publish` command in [[git flow|git-flow]] and create [pull requests](https://guides.github.com/introduction/flow/) for your features. Review and accept each other's pull requests.
 
