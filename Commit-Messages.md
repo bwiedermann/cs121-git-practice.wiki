@@ -1,0 +1,3 @@
+It is good practice to write informative commit messages, so that your code has a good record of the changes you have made over time. 
+
+A team often agrees upon some conventions for commit messages, so that it is easy to identify different kinds of changes. There isn't a single, agreed-upon convention for commit messages; the important thing is to choose one and stick to it. If you are looking for a convention to use, consider [this format for commit messages](https://hashnode.com/post/which-commit-message-convention-do-you-use-at-work-ck3e4jbdd00zyo4s1h7mc7e0g#ck4mwccd300qrdes173jqx2vw).

@@ -1,0 +1,4 @@
+## Project management with GitHub Projects
+GitHub organizations and repositories have support for [project management](https://github.com/features/project-management/). GitHub's [Project Boards](https://help.github.com/en/github/managing-your-work-on-github/about-project-boards) are a good way to see your project from a high level. Here is a [more concise tutorial](https://docs.google.com/document/d/13cokx0ArNkau9i3zsxzrYQpPViqoU4QOGa84wP1op_E/edit) from a previous semester of CS 121.
+
+GitHub also integrates with many other [project-management services](https://github.com/marketplace/category/project-management), including [CodeTree](https://github.com/marketplace/codetree), [Jira](https://github.com/marketplace/jira-software-github), and [GitKraken](https://github.com/marketplace/gitkraken-glo-boards).
